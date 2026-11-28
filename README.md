@@ -1,22 +1,13 @@
-# Currículum Vitae Web
+# Angel Santillan Diaz — Currículum Vitae Web
 
-Sitio web personal de Currículum Vitae (CV) interactivo, estructurado con HTML, CSS y JavaScript.
+Sitio web personal de **Currículum Vitae (CV)** interactivo, desarrollado con HTML, CSS y JavaScript. Enfocado en programación de software, desarrollo web, videojuegos y tecnologías de la información.
+
+## Acerca de mí
+
+Estudiante de **Ingeniería en Tecnologías de la Información e Innovación Digital (TIeID)** en la Universidad Tecnológica de Mineral de la Reforma (UTMiR), con experiencia práctica en desarrollo web, programación, diseño 3D, redes y creación de contenido.
 
 ## Estructura del proyecto
 
-- `CV/cv.html`: Estructura principal del currículum y contenido.
-- `CV/styles.css`: Estilos visuales y diseño de la interfaz.
-- `CV/cv.js`: Lógica e interactividad del sitio.
-
-## Despliegue en Netlify
-
-Este proyecto está pensado para despliegue estático en **Netlify**:
-
-1. Sube el repositorio a **GitHub**.
-2. Conecta el repositorio en **Netlify** (*Add new site* → *Import an existing project*).
-3. Configura el **Publish directory** apuntando a `CV` (si dejas los archivos dentro de esa carpeta) y deja el comando de build vacío si es un sitio estático puro.
-4. *(Recomendado)* Si deseas que la página principal abra directamente en la raíz del dominio de Netlify, renombra `CV/cv.html` a `CV/index.html`.
-
-## Uso local
-
-Solo abre `CV/cv.html` en tu navegador o utiliza un servidor local (como *Live Server* en VS Code).
+- `index.html`: Estructura principal del currículum, secciones y contenido.
+- `styles.css`: Estilos visuales y diseño de la interfaz.
+- `cv.js`: Scripts e interactividad del sitio.
